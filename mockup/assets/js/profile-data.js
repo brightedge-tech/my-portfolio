@@ -11,14 +11,16 @@
     name: "Ayeah Derrick Nsom-M",
     title: "Cloud & DevOps Engineer",
     location: null,
-    email: "derricknsom0@gmail.com",
+    email: "ayeahderick@gmail.com",
+    alternateEmail: "nsomextechnologies@gmail.com",
+    whatsapp: "+237651629350",
     phone: "+86 139 4902 6940",
     photo: "assets/img/profile.jpg",
     photoAlt: "Portrait of Ayeah Derrick Nsom-M",
     cvPdf: null,
-    intro: "I am a Cloud & DevOps Engineer focused on cloud engineering, infrastructure automation and reliable delivery workflows. My work covers cloud architecture, CI/CD and deployment pipelines, application infrastructure and modernization, and building technology solutions through to delivery.",
-    bio: "I work across cloud infrastructure, DevOps practice and application delivery, with an interest in infrastructure as code, secure pipelines and observability. My portfolio projects include Terraform-provisioned AWS environments and a DevSecOps pipeline on AWS EKS.",
-    summary: "Cloud & DevOps Engineer working across cloud architecture, infrastructure automation, CI/CD and deployment workflows, and application infrastructure modernization.",
+    intro: "I am a Cloud & DevOps Engineer focused on cloud engineering, infrastructure automation and reliable delivery workflows across AWS, Microsoft Azure and Google Cloud. I combine technical delivery with project planning, agile coordination and clear stakeholder communication.",
+    bio: "I work across cloud infrastructure, DevOps practice and application delivery, with an interest in infrastructure as code, secure pipelines and observability. My portfolio projects include Terraform-provisioned AWS environments and a DevSecOps pipeline on AWS EKS. I also support project planning, delivery coordination and stakeholder communication.",
+    summary: "Cloud & DevOps Engineer working across AWS, Microsoft Azure and Google Cloud, with experience in cloud architecture, infrastructure automation, CI/CD, application modernization and project delivery.",
     approach: [
       ["Building reliable infrastructure", "Define environments as code so they can be reviewed, repeated and recovered."],
       ["Automating repetitive processes", "Replace manual, error-prone steps with scripted and pipeline-driven ones."],
@@ -86,7 +88,7 @@
     ],
     skills: [
       { group: "Operating systems", items: ["Linux", "Windows Server"] },
-      { group: "Cloud platforms", items: ["AWS (EC2, EKS, IAM, S3, RDS)", "Azure (Active Directory/Entra ID)", "GCP"] },
+      { group: "Cloud platforms", items: ["AWS (EC2, EKS, IAM, S3, RDS)", "Microsoft Azure", "Google Cloud Platform (GCP)"] },
       { group: "Security", items: ["Snyk", "SonarQube", "Trivy", "RBAC", "HashiCorp Vault"] },
       { group: "Databases", items: ["MySQL", "PostgreSQL", "MongoDB"] },
       { group: "Container orchestration", items: ["Kubernetes", "Helm", "Docker"] },
@@ -96,6 +98,7 @@
       { group: "Configuration management", items: ["Ansible", "Puppet"] },
       { group: "Version control", items: ["Git", "GitHub", "GitLab"] },
       { group: "Scripting & programming", items: ["Bash", "Python"] },
+      { group: "Project management", items: ["Project planning", "Agile delivery", "Jira", "Confluence", "Stakeholder communication"] },
       { group: "SDLC & collaboration", items: ["Agile", "Jira", "Confluence", "Slack"] },
       { group: "AI tools", items: ["GitHub Copilot", "Amazon Q Developer", "Cursor AI", "Claude", "OpenAI API"] }
     ]

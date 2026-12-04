@@ -32,19 +32,55 @@
   </ul>
 </nav>
 <main id="main">
-<div class="page-hero"><p class="kicker">Contact</p><h1>Let's discuss your project.</h1><p>Choose the service you are interested in and tell me a little about it.</p></div>
-<div class="container"><form class="form" id="contact-form" action="mailto:" method="post" enctype="text/plain">
-<label>Name<input name="name" required autocomplete="name"></label>
-<label>Email<input name="email" type="email" required autocomplete="email"></label>
-<label>Service<select name="service" id="contact-service"><option value="">General enquiry</option></select></label>
-<label>Message<textarea name="message" rows="5" required></textarea></label>
-<button class="btn b1" type="submit" disabled aria-disabled="true">Sending not yet connected</button>
-<p class="muted">This form is a placeholder: a delivery endpoint (email service or API) still needs to be connected.</p>
-</form></div>
+<div class="page-hero"><p class="kicker">Contact</p><h1>Let's discuss your project.</h1><p>Reach me directly or send a project enquiry using the form below.</p></div>
+<div class="container"><div class="contact-grid">
+<article class="contact-card"><p class="kicker">Phone</p><h2>Call or message</h2><a href="tel:+8613949026940">+86 139 4902 6940</a></article>
+<article class="contact-card"><p class="kicker">WhatsApp</p><h2>Cameroon</h2><a href="https://wa.me/237651629350" target="_blank" rel="noopener noreferrer">+237 651 629 350</a></article>
+<article class="contact-card"><p class="kicker">Website</p><h2>NSOMEX</h2><a href="https://www.nsomex.com" target="_blank" rel="noopener noreferrer">www.nsomex.com</a></article>
+<article class="contact-card"><p class="kicker">Email</p><h2>Send a message</h2><a href="mailto:ayeahderick@gmail.com">ayeahderick@gmail.com</a><a href="mailto:nsomextechnologies@gmail.com">nsomextechnologies@gmail.com</a></article>
+<article class="contact-card"><p class="kicker">Professional</p><h2>Connect online</h2><a href="https://linkedin.com/in/derrick-nsom-m-5332aa388" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/brightedge-tech" target="_blank" rel="noopener noreferrer">GitHub ↗</a></article>
+</div>
+<section class="contact-form-wrap" aria-labelledby="contact-form-title">
+  <p class="kicker">Project enquiry</p>
+  <h2 id="contact-form-title">Tell me what you need</h2>
+  <p class="muted">Share a few details and I’ll get back to you by email.</p>
+  <form class="form" id="contact-form" action="/api/contact" method="post">
+    <label for="contact-name">Your name
+      <input id="contact-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+    </label>
+    <label for="contact-email">Email address
+      <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+    </label>
+    <label for="contact-service">What can I help with?
+      <select id="contact-service" name="service" required>
+        <option value="">Choose a topic</option>
+        <option>Cloud migration</option>
+        <option>Cloud architecture</option>
+        <option>DevOps and automation</option>
+        <option>Cloud cost optimization</option>
+        <option>Application modernization</option>
+        <option>Project management</option>
+        <option>Other</option>
+      </select>
+    </label>
+    <label for="contact-message">Project details
+      <textarea id="contact-message" name="message" rows="6" minlength="10" maxlength="5000" required></textarea>
+    </label>
+    <div class="contact-trap" aria-hidden="true">
+      <label for="contact-website">Leave this field empty
+        <input id="contact-website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </label>
+    </div>
+    <button class="btn b1" type="submit">Send enquiry</button>
+    <p class="form-status" id="contact-form-status" role="status" aria-live="polite"></p>
+  </form>
+</section>
+</div>
 </main>
 <footer>© Ayeah Derrick Nsom-M · Cloud &amp; DevOps Engineer · <a href="blog/">Blog</a></footer>
 <script src="assets/js/services-data.js"></script>
 <script src="assets/js/tech-data.js"></script>
 <script src="assets/js/app.js"></script>
+<script src="assets/js/contact.js"></script>
 </body>
 </html>

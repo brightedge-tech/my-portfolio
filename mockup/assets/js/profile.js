@@ -17,7 +17,9 @@
   function contact() {
     var c = [];
     if (P.email) c.push('<a href="mailto:' + esc(P.email) + '">' + esc(P.email) + "</a>");
+    if (P.alternateEmail) c.push('<a href="mailto:' + esc(P.alternateEmail) + '">' + esc(P.alternateEmail) + "</a>");
     if (P.phone) c.push('<a href="tel:' + esc(P.phone.replace(/[^+\d]/g, "")) + '">' + esc(P.phone) + "</a>");
+    if (P.whatsapp) c.push('<a href="https://wa.me/' + esc(P.whatsapp.replace(/\D/g, "")) + '" target="_blank" rel="noopener noreferrer">WhatsApp ' + esc(P.whatsapp) + "</a>");
     return c.length ? '<p class="cv-contact">' + c.join(" \u00b7 ") + "</p>" : "";
   }
   function cvBtn(cls) {

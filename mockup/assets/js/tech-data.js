@@ -19,6 +19,8 @@ window.TECH_CATEGORIES = [
     { name: "Linux", note: "Server operating system" }, { name: "Ubuntu", note: "Linux distribution" }, { name: "Windows Server", note: "Server operating system" }] },
   { id: "security", name: "Security & Networking", items: [
     { name: "IAM", note: "Access management" }, { name: "VPC networking", note: "Network design" }, { name: "TLS / certificates", note: "Transport security" }] },
+  { id: "management", name: "Project Management", items: [
+    { name: "Project planning", note: "Scope, schedule and delivery" }, { name: "Agile", note: "Iterative delivery" }, { name: "Jira", note: "Project and task tracking" }] },
   { id: "apps", name: "Application Development", items: [
     { name: "Node.js", note: "Backend runtime" }, { name: "REST APIs", note: "Service interfaces" }, { name: "Microservices", note: "Architecture style" }] }
 ];
