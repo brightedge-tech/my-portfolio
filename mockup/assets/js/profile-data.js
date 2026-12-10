@@ -17,7 +17,7 @@
     phone: "+86 139 4902 6940",
     photo: "assets/img/profile.jpg",
     photoAlt: "Portrait of Ayeah Derrick Nsom-M",
-    cvPdf: null,
+    cvPdf: "assets/cv/ayeah-derrick-nsom-m-cv.pdf",
     intro: "I am a Cloud & DevOps Engineer focused on cloud engineering, infrastructure automation and reliable delivery workflows across AWS, Microsoft Azure and Google Cloud. I combine technical delivery with project planning, agile coordination and clear stakeholder communication.",
     bio: "I work across cloud infrastructure, DevOps practice and application delivery, with an interest in infrastructure as code, secure pipelines and observability. My portfolio projects include Terraform-provisioned AWS environments and a DevSecOps pipeline on AWS EKS. I also support project planning, delivery coordination and stakeholder communication.",
     summary: "Cloud & DevOps Engineer working across AWS, Microsoft Azure and Google Cloud, with experience in cloud architecture, infrastructure automation, CI/CD, application modernization and project delivery.",
@@ -36,30 +36,49 @@
       { id: "nsomex", label: "NSOMEX website", url: "https://www.nsomex.com" }
     ],
     experience: [
+      
       {
-        title: "DevOps Engineer", organization: "Etech Consulting LLC", type: null, location: "Ohio City, OH (Remote)",
-        start: "February 2020", end: "Present", description: null,
+        title: "DevOps Engineer",
+        organization: "Etech Consulting LLC",
+        type: null,
+        location: "Ohio City, OH (Remote)",
+        start: "February 2020",
+        end: "Present",
+        description: "Designing and operating reliable cloud infrastructure and delivery platforms for production workloads.",
         responsibilities: [
-          "Automated CI/CD rollbacks when errors exceeded defined thresholds.",
-          "Created Python and AWS Lambda scripts to shut down and restart non-production Dev and Staging environments.",
-          "Participated in 24/7 production on-call incident response.",
-          "Performed troubleshooting and root cause analysis.",
-          "Designed highly available AWS architectures using EC2, S3, RDS and Lambda.",
-          "Monitored infrastructure using CloudWatch, Prometheus and Grafana.",
-          "Applied security practices involving firewalls, VPNs, IAM and encryption.",
-          "Collaborated with development, QA and operations teams.",
-          "Mentored junior engineers.",
-          "Containerized applications using Docker and Kubernetes.",
-          "Automated deployments using Ansible and Terraform.",
-          "Used Terraform to deploy AWS VPC infrastructure and Kubernetes clusters."
+          "Designed, implemented and maintained Jenkins and GitHub Actions CI/CD pipelines for 35+ microservices, integrating Docker builds, automated testing and deployment workflows.",
+          "Automated non-production Dev and Staging environment shutdowns and restarts using Python and AWS Lambda scripts.",
+          "Led the migration of 28 on-premises services to AWS EC2, RDS and S3, using Terraform to provision and manage infrastructure.",
+          "Managed and optimized three production Kubernetes clusters on AWS EKS, comprising 180+ worker nodes, using Helm deployments, cluster autoscaling and workload resource optimization.",
+          "Built and maintained a Prometheus, Grafana and Alertmanager observability stack for 120+ services, defining SLOs and severity-based alerting.",
+          "Integrated DevSecOps controls across 25 repositories using SonarQube for SAST and Trivy for container vulnerability scanning, with automated security gates.",
+          "Led production incident response for a 24/7 platform serving 2M+ users, developing operational runbooks, escalation procedures and blameless postmortems.",
+          "Built a self-service Internal Developer Platform using Backstage and Argo CD, enabling eight development teams to deploy applications independently.",
+          "Mentored and supported junior DevOps engineers through structured onboarding, technical knowledge sharing and pair programming in Terraform and Kubernetes.",
+          "Developed Python automation for environment provisioning and release approval workflows, reducing manual administrative work and standardizing release processes."
         ],
-        contributions: [],
-        technologies: ["AWS", "EC2", "S3", "RDS", "Lambda", "CloudWatch", "IAM", "Kubernetes", "Docker", "Terraform", "Ansible", "Python", "Prometheus", "Grafana"],
+        contributions: [
+          "Optimized CI/CD execution through parallel jobs, build caching and automation.",
+          "Implemented Multi-AZ architecture and improved AWS resource allocation.",
+          "Standardized service onboarding and GitOps deployment workflows.",
+          "Implemented automated security checks to identify and block critical vulnerabilities before production."
+        ],
+        technologies: [
+          "AWS", "EC2", "EKS", "RDS", "S3", "Lambda", "Terraform", "Kubernetes", "Helm", "Docker",
+          "Jenkins", "GitHub Actions", "Python", "Prometheus", "Grafana", "Alertmanager",
+          "SonarQube", "Trivy", "Backstage", "Argo CD"
+        ],
         achievements: [
-          "Reduced monthly hosting costs by 25% by identifying and terminating underutilized cloud resources.",
-          "Maintained 99% system uptime by migrating critical workloads to highly available Kubernetes clusters."
+          "Reduced average deployment time from 90 to 12 minutes and increased release frequency across 35+ microservices.",
+          "Reduced monthly infrastructure costs by 32% while improving service availability to 99.95% during the migration of 28 services to AWS.",
+          "Supported 40% traffic growth without manual capacity provisioning and reduced Kubernetes pod scheduling failures by 85%.",
+          "Reduced Mean Time to Recovery (MTTR) from 45 to 8 minutes and alert noise by 70% across 120+ monitored services.",
+          "Reduced security review time per release from two days to four hours while blocking 40+ critical vulnerabilities before production.",
+          "Reduced Sev-1 incidents by 60% year over year and average customer-facing downtime per incident from 22 to 6 minutes.",
+          "Reduced platform-team support tickets by 50% and shortened new-service onboarding from two weeks to two days."
         ]
       },
+
       {
         title: "Linux System Administrator", organization: "CHS", type: null, location: "Bamenda",
         start: "October 2017", end: "December 2019", description: null,
